@@ -5,7 +5,6 @@ public class Main {
         int numberOne = 22;
         int numberTwo = 23;
         double doubleOne = 1.2;
-
         int max = Integer.MAX_VALUE;
         int result = max + 1;
 
@@ -24,7 +23,5 @@ public class Main {
 
         //Переполнение
         System.out.println(result);
-
     }
-
 }
